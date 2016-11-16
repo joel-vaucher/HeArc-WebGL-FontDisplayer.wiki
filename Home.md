@@ -1,4 +1,4 @@
-Welcome to the HeArc-WebGL-FontDisplayer wiki!
+Bienvenue sur le wiki de HeArc-WebGL-FontDisplayer!
 
 # Bibliothèques intéressantes
 
