@@ -9,3 +9,9 @@ Bienvenue sur le wiki de HeArc-WebGL-FontDisplayer!
 * [Polygon Triangulation](https://en.wikipedia.org/wiki/Polygon_triangulation)
 * [Triangulation d'un polygone](http://www.cs.uu.nl/docs/vakken/ga/slides3.pdf)
 * [Triangulation](https://www.cs.ucsb.edu/~suri/cs235/Triangulation.pdf)
+
+## Upload d'un ou plusieurs fichiers
+
+* [Documentation MDN](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
+* [FileSave.js](https://github.com/eligrey/FileSaver.js)
+* [FileSystem API](https://www.html5rocks.com/en/tutorials/file/filesystem/)
