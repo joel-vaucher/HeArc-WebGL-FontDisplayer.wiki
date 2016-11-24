@@ -15,3 +15,4 @@ Bienvenue sur le wiki de HeArc-WebGL-FontDisplayer!
 * [Documentation MDN](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
 * [FileSave.js](https://github.com/eligrey/FileSaver.js)
 * [FileSystem API](https://www.html5rocks.com/en/tutorials/file/filesystem/)
+* [DataTransfer.files](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/files)
