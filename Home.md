@@ -12,7 +12,7 @@ Bienvenue sur le wiki de HeArc-WebGL-FontDisplayer!
 
 ## Upload d'un ou plusieurs fichiers
 
-* [Documentation MDN (ObjectURL)](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
+* [Documentation MDN sur la classe ObjectURL](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
 * [FileSave.js](https://github.com/eligrey/FileSaver.js)
 * [FileSystem API](https://www.html5rocks.com/en/tutorials/file/filesystem/)
 * [DataTransfer.files](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/files)
